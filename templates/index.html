@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Info</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body class="bg-light">
+
+<div class="container mt-5">
+  <div class="card shadow p-4">
+    <h2 class="mb-4 text-primary">Enter Your Details</h2>
+    <form action="/Predict" method="POST">
+      
+      <!-- CGPA -->
+      <div class="mb-3">
+        <label for="CGPA" class="form-label">CGPA</label>
+        <input type="number" step="0.01" class="form-control" id="CGPA" name="CGPA" placeholder="Enter your CGPA" required>
+      </div>
+
+        <!-- Internships -->
+      <div class="mb-3">
+        <label for="Internships" class="form-label">Internships</label>
+        <input type="number" class="form-control" id="Internships" name="Internships" placeholder="Enter your no of Internships" required>
+      </div>
+      
+      <!-- Projects -->
+      <div class="mb-3">
+        <label for="Projects" class="form-label">Projects</label>
+        <input type="number" class="form-control" id="Projects" name="Projects" placeholder="Enter your no of Projects" required>
+      </div>
+
+      <!-- AptitudeTestScore -->
+      <div class="mb-3">
+        <label for="AptitudeTestScore" class="form-label">AptitudeTestScore (%)</label>
+        <input type="number" class="form-control" id="AptitudeTestScore" name="AptitudeTestScore" placeholder="Enter AptitudeTestScore percentage" required>
+      </div>
+      
+      <!-- SoftSkillsRating -->
+      <div class="mb-3">
+        <label for="SoftSkillsRating" class="form-label">SoftSkillsRating</label>
+        <input type="number" class="form-control" id="SoftSkillsRating" name="SoftSkillsRating" placeholder="Enter your SoftSkillsRating out of 5" required>
+      </div>
+      
+       <!-- SSC_Marks -->
+      <div class="mb-3">
+        <label for="SSC_Marks" class="form-label">SSC_Marks %</label>
+        <input type="number" class="form-control" id="SSC_Marks" name="SSC_Marks" placeholder="Enter your SSC_Marks in percentage" required>
+      </div>
+      <!-- Submit -->
+      <button type="submit" class="btn btn-success w-100">Submit</button>
+    </form>
+   
+  </div>
+</div>
+
+
+</body>
+</html>
